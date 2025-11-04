@@ -3,7 +3,7 @@
 Stores name and salary.
 Includes getters/setters:
 
-Name must be non-empty and alphabetic.
+Name must be not null.
 Salary must be positive and numeric.
 
 ⚙️ Program Features
