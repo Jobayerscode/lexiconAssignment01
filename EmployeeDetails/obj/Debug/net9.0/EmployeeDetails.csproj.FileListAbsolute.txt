@@ -1,0 +1,14 @@
+A:\MSI\Lexicon\assigment01\EmployeeDetails\bin\Debug\net9.0\EmployeeDetails.exe
+A:\MSI\Lexicon\assigment01\EmployeeDetails\bin\Debug\net9.0\EmployeeDetails.deps.json
+A:\MSI\Lexicon\assigment01\EmployeeDetails\bin\Debug\net9.0\EmployeeDetails.runtimeconfig.json
+A:\MSI\Lexicon\assigment01\EmployeeDetails\bin\Debug\net9.0\EmployeeDetails.dll
+A:\MSI\Lexicon\assigment01\EmployeeDetails\bin\Debug\net9.0\EmployeeDetails.pdb
+A:\MSI\Lexicon\assigment01\EmployeeDetails\obj\Debug\net9.0\EmployeeDetails.GeneratedMSBuildEditorConfig.editorconfig
+A:\MSI\Lexicon\assigment01\EmployeeDetails\obj\Debug\net9.0\EmployeeDetails.AssemblyInfoInputs.cache
+A:\MSI\Lexicon\assigment01\EmployeeDetails\obj\Debug\net9.0\EmployeeDetails.AssemblyInfo.cs
+A:\MSI\Lexicon\assigment01\EmployeeDetails\obj\Debug\net9.0\EmployeeDetails.csproj.CoreCompileInputs.cache
+A:\MSI\Lexicon\assigment01\EmployeeDetails\obj\Debug\net9.0\EmployeeDetails.dll
+A:\MSI\Lexicon\assigment01\EmployeeDetails\obj\Debug\net9.0\refint\EmployeeDetails.dll
+A:\MSI\Lexicon\assigment01\EmployeeDetails\obj\Debug\net9.0\EmployeeDetails.pdb
+A:\MSI\Lexicon\assigment01\EmployeeDetails\obj\Debug\net9.0\EmployeeDetails.genruntimeconfig.cache
+A:\MSI\Lexicon\assigment01\EmployeeDetails\obj\Debug\net9.0\ref\EmployeeDetails.dll
